@@ -21,4 +21,6 @@ This project applies machine learning techniques to public health datasets to ex
 - Visualization of ML outputs
 - Reproducible research practices
 
-## 📁 Repository Structure
+# How to Run the Code
+All code is written in R and can be run in RStudio.
+Datasets are publicly available and linked in the data/raw/ folder.
